@@ -1,0 +1,1058 @@
+sample,Model_Group,Cell_Type,Fraction
+JK124_reg1_org,Organoid,Malignant,100.0
+JK124_reg1_tis,Primary Tissue,Malignant,96.55083655083655
+JK124_reg1_tis,Primary Tissue,Endothelial,1.9047619047619049
+JK124_reg1_tis,Primary Tissue,Fibroblast,1.106821106821107
+JK124_reg1_tis,Primary Tissue,Immune,0.4375804375804376
+JK124_reg2_org,Organoid,Fibroblast,99.15966386554622
+JK124_reg2_org,Organoid,Malignant,0.8403361344537815
+JK124_reg2_tis,Primary Tissue,Malignant,90.73614557485526
+JK124_reg2_tis,Primary Tissue,Immune,3.4739454094292808
+JK124_reg2_tis,Primary Tissue,Fibroblast,3.0603804797353185
+JK124_reg2_tis,Primary Tissue,Endothelial,2.729528535980149
+JK125_reg1_org,Organoid,Malignant,99.47780678851174
+JK125_reg1_org,Organoid,Oligodendrocyte,0.45691906005221933
+JK125_reg1_org,Organoid,Fibroblast,0.06527415143603134
+JK125_reg1_tis,Primary Tissue,Malignant,96.87308399754751
+JK125_reg1_tis,Primary Tissue,Endothelial,2.023298589822195
+JK125_reg1_tis,Primary Tissue,Oligodendrocyte,0.6131207847946045
+JK125_reg1_tis,Primary Tissue,Fibroblast,0.3678724708767627
+JK125_reg1_tis,Primary Tissue,Immune,0.1226241569589209
+JK125_reg2_org,Organoid,Malignant,99.89436619718309
+JK125_reg2_org,Organoid,Oligodendrocyte,0.10563380281690139
+JK125_reg2_tis,Primary Tissue,Malignant,94.21686746987952
+JK125_reg2_tis,Primary Tissue,Fibroblast,2.7309236947791167
+JK125_reg2_tis,Primary Tissue,Immune,2.7309236947791167
+JK125_reg2_tis,Primary Tissue,Endothelial,0.321285140562249
+JK126_reg1_org,Organoid,Malignant,91.0979228486647
+JK126_reg1_org,Organoid,Immune,8.209693372898121
+JK126_reg1_org,Organoid,Fibroblast,0.6923837784371909
+JK126_reg1_tis,Primary Tissue,Malignant,89.71807628524047
+JK126_reg1_tis,Primary Tissue,Immune,9.369817578772803
+JK126_reg1_tis,Primary Tissue,Endothelial,0.5804311774461027
+JK126_reg1_tis,Primary Tissue,Fibroblast,0.33167495854063017
+JK126_reg2_org,Organoid,Malignant,93.79532634971797
+JK126_reg2_org,Organoid,Immune,3.7066881547139405
+JK126_reg2_org,Organoid,Fibroblast,2.49798549556809
+JK126_reg2_tis,Primary Tissue,Immune,49.549549549549546
+JK126_reg2_tis,Primary Tissue,Malignant,48.730548730548726
+JK126_reg2_tis,Primary Tissue,Endothelial,1.2285012285012284
+JK126_reg2_tis,Primary Tissue,Fibroblast,0.4914004914004914
+JK134_reg1_org,Organoid,Malignant,99.09365558912387
+JK134_reg1_org,Organoid,Immune,0.6042296072507553
+JK134_reg1_org,Organoid,Fibroblast,0.3021148036253776
+JK134_reg1_tis,Primary Tissue,Malignant,98.78957169459963
+JK134_reg1_tis,Primary Tissue,Fibroblast,0.6517690875232774
+JK134_reg1_tis,Primary Tissue,Immune,0.37243947858473
+JK134_reg1_tis,Primary Tissue,Endothelial,0.186219739292365
+JK134_reg2_org,Organoid,Malignant,96.99115044247787
+JK134_reg2_org,Organoid,Oligodendrocyte,3.0088495575221237
+JK134_reg2_tis,Primary Tissue,Malignant,91.31334022750775
+JK134_reg2_tis,Primary Tissue,Immune,5.377456049638056
+JK134_reg2_tis,Primary Tissue,Fibroblast,1.2409513960703205
+JK134_reg2_tis,Primary Tissue,Oligodendrocyte,1.2409513960703205
+JK134_reg2_tis,Primary Tissue,Endothelial,0.8273009307135472
+JK136_reg1_org,Organoid,Malignant,93.72738238841978
+JK136_reg1_org,Organoid,Immune,3.1363088057901085
+JK136_reg1_org,Organoid,Fibroblast,2.8950542822677927
+JK136_reg1_org,Organoid,Oligodendrocyte,0.24125452352231602
+JK136_reg1_tis,Primary Tissue,Malignant,60.47565118912798
+JK136_reg1_tis,Primary Tissue,Immune,34.42808607021517
+JK136_reg1_tis,Primary Tissue,Fibroblast,2.8312570781426953
+JK136_reg1_tis,Primary Tissue,Endothelial,2.2650056625141564
+JK136_reg2_org,Organoid,Malignant,75.21489971346705
+JK136_reg2_org,Organoid,Immune,12.607449856733524
+JK136_reg2_org,Organoid,Fibroblast,12.177650429799428
+JK136_reg2_tis,Primary Tissue,Malignant,49.21070693205216
+JK136_reg2_tis,Primary Tissue,Endothelial,25.94371997254633
+JK136_reg2_tis,Primary Tissue,Immune,21.962937542896363
+JK136_reg2_tis,Primary Tissue,Fibroblast,2.8826355525051475
+JK142_reg1_org,Organoid,Malignant,99.45280437756497
+JK142_reg1_org,Organoid,Immune,0.5471956224350205
+JK142_reg1_tis,Primary Tissue,Malignant,83.65122615803816
+JK142_reg1_tis,Primary Tissue,Immune,9.08265213442325
+JK142_reg1_tis,Primary Tissue,Fibroblast,5.722070844686648
+JK142_reg1_tis,Primary Tissue,Endothelial,1.544050862851953
+JK142_reg2_org,Organoid,Malignant,96.31979695431471
+JK142_reg2_org,Organoid,Immune,2.284263959390863
+JK142_reg2_org,Organoid,Oligodendrocyte,1.2690355329949239
+JK142_reg2_org,Organoid,Fibroblast,0.12690355329949238
+JK142_reg2_tis,Primary Tissue,Oligodendrocyte,70.47325102880659
+JK142_reg2_tis,Primary Tissue,Immune,15.843621399176955
+JK142_reg2_tis,Primary Tissue,Fibroblast,8.950617283950617
+JK142_reg2_tis,Primary Tissue,Neuron,3.60082304526749
+JK142_reg2_tis,Primary Tissue,Endothelial,1.02880658436214
+JK142_reg2_tis,Primary Tissue,Malignant,0.102880658436214
+JK152_reg1_org,Organoid,Malignant,99.09662215239592
+JK152_reg1_org,Organoid,Immune,0.9033778476040848
+JK152_reg1_tis,Primary Tissue,Malignant,94.31321084864392
+JK152_reg1_tis,Primary Tissue,Immune,3.3245844269466316
+JK152_reg1_tis,Primary Tissue,Endothelial,1.837270341207349
+JK152_reg1_tis,Primary Tissue,Fibroblast,0.5249343832020997
+JK152_reg2_org,Organoid,Malignant,99.43741209563994
+JK152_reg2_org,Organoid,Immune,0.450070323488045
+JK152_reg2_org,Organoid,Fibroblast,0.11251758087201125
+JK152_reg2_tis,Primary Tissue,Malignant,95.33582089552239
+JK152_reg2_tis,Primary Tissue,Immune,3.171641791044776
+JK152_reg2_tis,Primary Tissue,Endothelial,0.7462686567164178
+JK152_reg2_tis,Primary Tissue,Fibroblast,0.7462686567164178
+JK153_reg1_org,Organoid,Malignant,98.66381614110101
+JK153_reg1_org,Organoid,Immune,1.3361838588989845
+JK153_reg1_tis,Primary Tissue,Malignant,80.56467498358502
+JK153_reg1_tis,Primary Tissue,Fibroblast,10.702560735390676
+JK153_reg1_tis,Primary Tissue,Immune,6.106369008535785
+JK153_reg1_tis,Primary Tissue,Endothelial,2.6263952724885096
+JK153_reg2_org,Organoid,Malignant,92.34002802428772
+JK153_reg2_org,Organoid,Immune,7.51985053713218
+JK153_reg2_org,Organoid,Oligodendrocyte,0.09341429238673517
+JK153_reg2_org,Organoid,Fibroblast,0.046707146193367584
+JK153_reg2_tis,Primary Tissue,Malignant,59.90453460620525
+JK153_reg2_tis,Primary Tissue,Fibroblast,23.389021479713605
+JK153_reg2_tis,Primary Tissue,Endothelial,8.910103420843278
+JK153_reg2_tis,Primary Tissue,Immune,7.478122513922036
+JK153_reg2_tis,Primary Tissue,Oligodendrocyte,0.31821797931583135
+JK156_reg1_org,Organoid,Malignant,100.0
+JK156_reg1_tis,Primary Tissue,Malignant,78.10839532412326
+JK156_reg1_tis,Primary Tissue,Immune,16.259298618490966
+JK156_reg1_tis,Primary Tissue,Fibroblast,2.975557917109458
+JK156_reg1_tis,Primary Tissue,Endothelial,2.4442082890541976
+JK156_reg1_tis,Primary Tissue,Oligodendrocyte,0.21253985122210414
+JK156_reg2_org,Organoid,Malignant,99.82308712958867
+JK156_reg2_org,Organoid,Fibroblast,0.13268465280849182
+JK156_reg2_org,Organoid,Immune,0.044228217602830605
+JK156_reg2_tis,Primary Tissue,Malignant,88.91820580474933
+JK156_reg2_tis,Primary Tissue,Immune,6.068601583113456
+JK156_reg2_tis,Primary Tissue,Oligodendrocyte,2.3746701846965697
+JK156_reg2_tis,Primary Tissue,Fibroblast,1.8469656992084433
+JK156_reg2_tis,Primary Tissue,Endothelial,0.79155672823219
+JK163_reg1_org,Organoid,Malignant,91.67643610785463
+JK163_reg1_org,Organoid,Immune,7.737397420867527
+JK163_reg1_org,Organoid,Oligodendrocyte,0.5861664712778429
+JK163_reg1_tis,Primary Tissue,Malignant,67.75
+JK163_reg1_tis,Primary Tissue,Immune,25.083333333333336
+JK163_reg1_tis,Primary Tissue,Fibroblast,4.583333333333333
+JK163_reg1_tis,Primary Tissue,Endothelial,2.5833333333333335
+JK163_reg2_org,Organoid,Malignant,93.95711500974659
+JK163_reg2_org,Organoid,Immune,5.263157894736842
+JK163_reg2_org,Organoid,Oligodendrocyte,0.7797270955165692
+JK163_reg2_tis,Primary Tissue,Malignant,73.49869451697127
+JK163_reg2_tis,Primary Tissue,Immune,17.4934725848564
+JK163_reg2_tis,Primary Tissue,Fibroblast,4.569190600522193
+JK163_reg2_tis,Primary Tissue,Endothelial,2.610966057441253
+JK163_reg2_tis,Primary Tissue,Oligodendrocyte,1.8276762402088773
+JK196_reg1_org,Organoid,Malignant,88.34586466165413
+JK196_reg1_org,Organoid,Immune,11.56737998843262
+JK196_reg1_org,Organoid,Oligodendrocyte,0.08675534991324466
+JK196_reg1_tis,Primary Tissue,Malignant,78.00338409475465
+JK196_reg1_tis,Primary Tissue,Immune,19.740552735476594
+JK196_reg1_tis,Primary Tissue,Endothelial,1.071630005640158
+JK196_reg1_tis,Primary Tissue,Fibroblast,0.8460236886632826
+JK196_reg1_tis,Primary Tissue,Oligodendrocyte,0.338409475465313
+JK202_reg1_org,Organoid,Malignant,97.24770642201835
+JK202_reg1_org,Organoid,Immune,2.6605504587155964
+JK202_reg1_org,Organoid,Oligodendrocyte,0.09174311926605505
+JK202_reg1_tis,Primary Tissue,Malignant,83.24909747292418
+JK202_reg1_tis,Primary Tissue,Immune,15.523465703971121
+JK202_reg1_tis,Primary Tissue,Endothelial,0.5776173285198556
+JK202_reg1_tis,Primary Tissue,Fibroblast,0.4332129963898917
+JK202_reg1_tis,Primary Tissue,Oligodendrocyte,0.21660649819494585
+JK124_reg1_org,Organoid,MES2_like,55.98935226264419
+JK124_reg1_org,Organoid,NPC2_like,20.67435669920142
+JK124_reg1_org,Organoid,MES1_like,19.4321206743567
+JK124_reg1_org,Organoid,AC_like,2.0408163265306123
+JK124_reg1_org,Organoid,NPC1_like,1.8633540372670807
+JK124_reg1_org,Organoid,OPC_like,0.0
+JK124_reg1_org,Primary Tissue,AC_like,0.0
+JK124_reg1_org,Primary Tissue,MES1_like,0.0
+JK124_reg1_org,Primary Tissue,MES2_like,0.0
+JK124_reg1_org,Primary Tissue,NPC1_like,0.0
+JK124_reg1_org,Primary Tissue,NPC2_like,0.0
+JK124_reg1_org,Primary Tissue,OPC_like,0.0
+JK124_reg1_tis,Organoid,AC_like,0.0
+JK124_reg1_tis,Organoid,MES1_like,0.0
+JK124_reg1_tis,Organoid,MES2_like,0.0
+JK124_reg1_tis,Organoid,NPC1_like,0.0
+JK124_reg1_tis,Organoid,NPC2_like,0.0
+JK124_reg1_tis,Organoid,OPC_like,0.0
+JK124_reg1_tis,Primary Tissue,AC_like,55.958411090375904
+JK124_reg1_tis,Primary Tissue,MES2_like,29.005598507064782
+JK124_reg1_tis,Primary Tissue,MES1_like,13.463076512929886
+JK124_reg1_tis,Primary Tissue,NPC1_like,1.3596374300186616
+JK124_reg1_tis,Primary Tissue,NPC2_like,0.21327645961077046
+JK124_reg1_tis,Primary Tissue,OPC_like,0.0
+JK124_reg2_org,Organoid,MES1_like,100.0
+JK124_reg2_org,Organoid,AC_like,0.0
+JK124_reg2_org,Organoid,MES2_like,0.0
+JK124_reg2_org,Organoid,NPC1_like,0.0
+JK124_reg2_org,Organoid,NPC2_like,0.0
+JK124_reg2_org,Organoid,OPC_like,0.0
+JK124_reg2_org,Primary Tissue,AC_like,0.0
+JK124_reg2_org,Primary Tissue,MES1_like,0.0
+JK124_reg2_org,Primary Tissue,MES2_like,0.0
+JK124_reg2_org,Primary Tissue,NPC1_like,0.0
+JK124_reg2_org,Primary Tissue,NPC2_like,0.0
+JK124_reg2_org,Primary Tissue,OPC_like,0.0
+JK124_reg2_tis,Organoid,AC_like,0.0
+JK124_reg2_tis,Organoid,MES1_like,0.0
+JK124_reg2_tis,Organoid,MES2_like,0.0
+JK124_reg2_tis,Organoid,NPC1_like,0.0
+JK124_reg2_tis,Organoid,NPC2_like,0.0
+JK124_reg2_tis,Organoid,OPC_like,0.0
+JK124_reg2_tis,Primary Tissue,AC_like,85.09571558796718
+JK124_reg2_tis,Primary Tissue,NPC1_like,7.429352780309936
+JK124_reg2_tis,Primary Tissue,MES2_like,3.691886964448496
+JK124_reg2_tis,Primary Tissue,NPC2_like,2.871467639015497
+JK124_reg2_tis,Primary Tissue,MES1_like,0.8659981768459436
+JK124_reg2_tis,Primary Tissue,OPC_like,0.04557885141294439
+JK125_reg1_cell,Organoid,AC_like,0.0
+JK125_reg1_cell,Organoid,MES1_like,0.0
+JK125_reg1_cell,Organoid,MES2_like,0.0
+JK125_reg1_cell,Organoid,NPC1_like,0.0
+JK125_reg1_cell,Organoid,NPC2_like,0.0
+JK125_reg1_cell,Organoid,OPC_like,0.0
+JK125_reg1_cell,Primary Tissue,AC_like,0.0
+JK125_reg1_cell,Primary Tissue,MES1_like,0.0
+JK125_reg1_cell,Primary Tissue,MES2_like,0.0
+JK125_reg1_cell,Primary Tissue,NPC1_like,0.0
+JK125_reg1_cell,Primary Tissue,NPC2_like,0.0
+JK125_reg1_cell,Primary Tissue,OPC_like,0.0
+JK125_reg1_org,Organoid,MES1_like,61.28608923884514
+JK125_reg1_org,Organoid,MES2_like,33.59580052493438
+JK125_reg1_org,Organoid,NPC2_like,2.8215223097112863
+JK125_reg1_org,Organoid,AC_like,2.0341207349081363
+JK125_reg1_org,Organoid,NPC1_like,0.26246719160104987
+JK125_reg1_org,Organoid,OPC_like,0.0
+JK125_reg1_org,Primary Tissue,AC_like,0.0
+JK125_reg1_org,Primary Tissue,MES1_like,0.0
+JK125_reg1_org,Primary Tissue,MES2_like,0.0
+JK125_reg1_org,Primary Tissue,NPC1_like,0.0
+JK125_reg1_org,Primary Tissue,NPC2_like,0.0
+JK125_reg1_org,Primary Tissue,OPC_like,0.0
+JK125_reg1_tis,Organoid,AC_like,0.0
+JK125_reg1_tis,Organoid,MES1_like,0.0
+JK125_reg1_tis,Organoid,MES2_like,0.0
+JK125_reg1_tis,Organoid,NPC1_like,0.0
+JK125_reg1_tis,Organoid,NPC2_like,0.0
+JK125_reg1_tis,Organoid,OPC_like,0.0
+JK125_reg1_tis,Primary Tissue,NPC1_like,53.48101265822785
+JK125_reg1_tis,Primary Tissue,OPC_like,26.265822784810126
+JK125_reg1_tis,Primary Tissue,NPC2_like,14.810126582278482
+JK125_reg1_tis,Primary Tissue,AC_like,5.443037974683544
+JK125_reg1_tis,Primary Tissue,MES1_like,0.0
+JK125_reg1_tis,Primary Tissue,MES2_like,0.0
+JK125_reg2_cell,Organoid,AC_like,0.0
+JK125_reg2_cell,Organoid,MES1_like,0.0
+JK125_reg2_cell,Organoid,MES2_like,0.0
+JK125_reg2_cell,Organoid,NPC1_like,0.0
+JK125_reg2_cell,Organoid,NPC2_like,0.0
+JK125_reg2_cell,Organoid,OPC_like,0.0
+JK125_reg2_cell,Primary Tissue,AC_like,0.0
+JK125_reg2_cell,Primary Tissue,MES1_like,0.0
+JK125_reg2_cell,Primary Tissue,MES2_like,0.0
+JK125_reg2_cell,Primary Tissue,NPC1_like,0.0
+JK125_reg2_cell,Primary Tissue,NPC2_like,0.0
+JK125_reg2_cell,Primary Tissue,OPC_like,0.0
+JK125_reg2_org,Organoid,MES2_like,43.14416637292915
+JK125_reg2_org,Organoid,NPC2_like,25.87240042298202
+JK125_reg2_org,Organoid,MES1_like,21.46633768064857
+JK125_reg2_org,Organoid,AC_like,5.216778286922806
+JK125_reg2_org,Organoid,NPC1_like,3.7010927035600987
+JK125_reg2_org,Organoid,OPC_like,0.5992245329573492
+JK125_reg2_org,Primary Tissue,AC_like,0.0
+JK125_reg2_org,Primary Tissue,MES1_like,0.0
+JK125_reg2_org,Primary Tissue,MES2_like,0.0
+JK125_reg2_org,Primary Tissue,NPC1_like,0.0
+JK125_reg2_org,Primary Tissue,NPC2_like,0.0
+JK125_reg2_org,Primary Tissue,OPC_like,0.0
+JK125_reg2_tis,Organoid,AC_like,0.0
+JK125_reg2_tis,Organoid,MES1_like,0.0
+JK125_reg2_tis,Organoid,MES2_like,0.0
+JK125_reg2_tis,Organoid,NPC1_like,0.0
+JK125_reg2_tis,Organoid,NPC2_like,0.0
+JK125_reg2_tis,Organoid,OPC_like,0.0
+JK125_reg2_tis,Primary Tissue,NPC1_like,66.49616368286445
+JK125_reg2_tis,Primary Tissue,OPC_like,13.384484228473998
+JK125_reg2_tis,Primary Tissue,NPC2_like,13.299232736572892
+JK125_reg2_tis,Primary Tissue,AC_like,6.138107416879795
+JK125_reg2_tis,Primary Tissue,MES2_like,0.5967604433077579
+JK125_reg2_tis,Primary Tissue,MES1_like,0.08525149190110827
+JK126_reg1_org,Organoid,AC_like,35.17915309446254
+JK126_reg1_org,Organoid,NPC2_like,28.555917480998914
+JK126_reg1_org,Organoid,MES2_like,15.200868621064062
+JK126_reg1_org,Organoid,MES1_like,14.115092290988057
+JK126_reg1_org,Organoid,NPC1_like,6.297502714440825
+JK126_reg1_org,Organoid,OPC_like,0.6514657980456027
+JK126_reg1_org,Primary Tissue,AC_like,0.0
+JK126_reg1_org,Primary Tissue,MES1_like,0.0
+JK126_reg1_org,Primary Tissue,MES2_like,0.0
+JK126_reg1_org,Primary Tissue,NPC1_like,0.0
+JK126_reg1_org,Primary Tissue,NPC2_like,0.0
+JK126_reg1_org,Primary Tissue,OPC_like,0.0
+JK126_reg1_tis,Organoid,AC_like,0.0
+JK126_reg1_tis,Organoid,MES1_like,0.0
+JK126_reg1_tis,Organoid,MES2_like,0.0
+JK126_reg1_tis,Organoid,NPC1_like,0.0
+JK126_reg1_tis,Organoid,NPC2_like,0.0
+JK126_reg1_tis,Organoid,OPC_like,0.0
+JK126_reg1_tis,Primary Tissue,AC_like,70.0554528650647
+JK126_reg1_tis,Primary Tissue,MES2_like,12.846580406654343
+JK126_reg1_tis,Primary Tissue,NPC1_like,8.687615526802219
+JK126_reg1_tis,Primary Tissue,NPC2_like,6.1922365988909425
+JK126_reg1_tis,Primary Tissue,OPC_like,1.2014787430683918
+JK126_reg1_tis,Primary Tissue,MES1_like,1.0166358595194085
+JK126_reg2_org,Organoid,AC_like,39.69072164948454
+JK126_reg2_org,Organoid,NPC1_like,28.006872852233677
+JK126_reg2_org,Organoid,NPC2_like,18.213058419243985
+JK126_reg2_org,Organoid,MES2_like,11.168384879725087
+JK126_reg2_org,Organoid,MES1_like,1.718213058419244
+JK126_reg2_org,Organoid,OPC_like,1.202749140893471
+JK126_reg2_org,Primary Tissue,AC_like,0.0
+JK126_reg2_org,Primary Tissue,MES1_like,0.0
+JK126_reg2_org,Primary Tissue,MES2_like,0.0
+JK126_reg2_org,Primary Tissue,NPC1_like,0.0
+JK126_reg2_org,Primary Tissue,NPC2_like,0.0
+JK126_reg2_org,Primary Tissue,OPC_like,0.0
+JK126_reg2_tis,Organoid,AC_like,0.0
+JK126_reg2_tis,Organoid,MES1_like,0.0
+JK126_reg2_tis,Organoid,MES2_like,0.0
+JK126_reg2_tis,Organoid,NPC1_like,0.0
+JK126_reg2_tis,Organoid,NPC2_like,0.0
+JK126_reg2_tis,Organoid,OPC_like,0.0
+JK126_reg2_tis,Primary Tissue,AC_like,55.63025210084034
+JK126_reg2_tis,Primary Tissue,NPC2_like,15.966386554621847
+JK126_reg2_tis,Primary Tissue,MES1_like,14.453781512605044
+JK126_reg2_tis,Primary Tissue,NPC1_like,7.226890756302522
+JK126_reg2_tis,Primary Tissue,MES2_like,4.201680672268908
+JK126_reg2_tis,Primary Tissue,OPC_like,2.5210084033613445
+JK134_reg1_org,Organoid,MES1_like,37.5
+JK134_reg1_org,Organoid,AC_like,33.53658536585366
+JK134_reg1_org,Organoid,MES2_like,28.96341463414634
+JK134_reg1_org,Organoid,NPC1_like,0.0
+JK134_reg1_org,Organoid,NPC2_like,0.0
+JK134_reg1_org,Organoid,OPC_like,0.0
+JK134_reg1_org,Primary Tissue,AC_like,0.0
+JK134_reg1_org,Primary Tissue,MES1_like,0.0
+JK134_reg1_org,Primary Tissue,MES2_like,0.0
+JK134_reg1_org,Primary Tissue,NPC1_like,0.0
+JK134_reg1_org,Primary Tissue,NPC2_like,0.0
+JK134_reg1_org,Primary Tissue,OPC_like,0.0
+JK134_reg1_tis,Organoid,AC_like,0.0
+JK134_reg1_tis,Organoid,MES1_like,0.0
+JK134_reg1_tis,Organoid,MES2_like,0.0
+JK134_reg1_tis,Organoid,NPC1_like,0.0
+JK134_reg1_tis,Organoid,NPC2_like,0.0
+JK134_reg1_tis,Organoid,OPC_like,0.0
+JK134_reg1_tis,Primary Tissue,AC_like,88.78416588124412
+JK134_reg1_tis,Primary Tissue,NPC1_like,5.372290292177191
+JK134_reg1_tis,Primary Tissue,MES2_like,3.8642789820923658
+JK134_reg1_tis,Primary Tissue,OPC_like,1.5080113100848256
+JK134_reg1_tis,Primary Tissue,MES1_like,0.47125353440150797
+JK134_reg1_tis,Primary Tissue,NPC2_like,0.0
+JK134_reg2_org,Organoid,MES2_like,65.14598540145985
+JK134_reg2_org,Organoid,MES1_like,22.08029197080292
+JK134_reg2_org,Organoid,AC_like,12.59124087591241
+JK134_reg2_org,Organoid,NPC2_like,0.18248175182481752
+JK134_reg2_org,Organoid,NPC1_like,0.0
+JK134_reg2_org,Organoid,OPC_like,0.0
+JK134_reg2_org,Primary Tissue,AC_like,0.0
+JK134_reg2_org,Primary Tissue,MES1_like,0.0
+JK134_reg2_org,Primary Tissue,MES2_like,0.0
+JK134_reg2_org,Primary Tissue,NPC1_like,0.0
+JK134_reg2_org,Primary Tissue,NPC2_like,0.0
+JK134_reg2_org,Primary Tissue,OPC_like,0.0
+JK134_reg2_tis,Organoid,AC_like,0.0
+JK134_reg2_tis,Organoid,MES1_like,0.0
+JK134_reg2_tis,Organoid,MES2_like,0.0
+JK134_reg2_tis,Organoid,NPC1_like,0.0
+JK134_reg2_tis,Organoid,NPC2_like,0.0
+JK134_reg2_tis,Organoid,OPC_like,0.0
+JK134_reg2_tis,Primary Tissue,AC_like,51.642129105322766
+JK134_reg2_tis,Primary Tissue,MES1_like,26.727066817667044
+JK134_reg2_tis,Primary Tissue,MES2_like,20.838052095130237
+JK134_reg2_tis,Primary Tissue,NPC1_like,0.5662514156285391
+JK134_reg2_tis,Primary Tissue,OPC_like,0.22650056625141565
+JK134_reg2_tis,Primary Tissue,NPC2_like,0.0
+JK136_reg1_org,Organoid,MES1_like,83.3976833976834
+JK136_reg1_org,Organoid,MES2_like,9.395109395109396
+JK136_reg1_org,Organoid,AC_like,7.207207207207207
+JK136_reg1_org,Organoid,NPC1_like,0.0
+JK136_reg1_org,Organoid,NPC2_like,0.0
+JK136_reg1_org,Organoid,OPC_like,0.0
+JK136_reg1_org,Primary Tissue,AC_like,0.0
+JK136_reg1_org,Primary Tissue,MES1_like,0.0
+JK136_reg1_org,Primary Tissue,MES2_like,0.0
+JK136_reg1_org,Primary Tissue,NPC1_like,0.0
+JK136_reg1_org,Primary Tissue,NPC2_like,0.0
+JK136_reg1_org,Primary Tissue,OPC_like,0.0
+JK136_reg1_tis,Organoid,AC_like,0.0
+JK136_reg1_tis,Organoid,MES1_like,0.0
+JK136_reg1_tis,Organoid,MES2_like,0.0
+JK136_reg1_tis,Organoid,NPC1_like,0.0
+JK136_reg1_tis,Organoid,NPC2_like,0.0
+JK136_reg1_tis,Organoid,OPC_like,0.0
+JK136_reg1_tis,Primary Tissue,AC_like,81.27340823970037
+JK136_reg1_tis,Primary Tissue,NPC1_like,9.176029962546817
+JK136_reg1_tis,Primary Tissue,MES1_like,5.2434456928838955
+JK136_reg1_tis,Primary Tissue,MES2_like,2.9962546816479403
+JK136_reg1_tis,Primary Tissue,OPC_like,1.3108614232209739
+JK136_reg1_tis,Primary Tissue,NPC2_like,0.0
+JK136_reg2_org,Organoid,MES1_like,83.61904761904762
+JK136_reg2_org,Organoid,MES2_like,15.238095238095239
+JK136_reg2_org,Organoid,AC_like,1.1428571428571428
+JK136_reg2_org,Organoid,NPC1_like,0.0
+JK136_reg2_org,Organoid,NPC2_like,0.0
+JK136_reg2_org,Organoid,OPC_like,0.0
+JK136_reg2_org,Primary Tissue,AC_like,0.0
+JK136_reg2_org,Primary Tissue,MES1_like,0.0
+JK136_reg2_org,Primary Tissue,MES2_like,0.0
+JK136_reg2_org,Primary Tissue,NPC1_like,0.0
+JK136_reg2_org,Primary Tissue,NPC2_like,0.0
+JK136_reg2_org,Primary Tissue,OPC_like,0.0
+JK136_reg2_tis,Organoid,AC_like,0.0
+JK136_reg2_tis,Organoid,MES1_like,0.0
+JK136_reg2_tis,Organoid,MES2_like,0.0
+JK136_reg2_tis,Organoid,NPC1_like,0.0
+JK136_reg2_tis,Organoid,NPC2_like,0.0
+JK136_reg2_tis,Organoid,OPC_like,0.0
+JK136_reg2_tis,Primary Tissue,AC_like,91.07391910739192
+JK136_reg2_tis,Primary Tissue,MES1_like,6.5550906555090656
+JK136_reg2_tis,Primary Tissue,NPC1_like,1.5341701534170153
+JK136_reg2_tis,Primary Tissue,OPC_like,0.8368200836820083
+JK136_reg2_tis,Primary Tissue,MES2_like,0.0
+JK136_reg2_tis,Primary Tissue,NPC2_like,0.0
+JK142_reg1_cell,Organoid,AC_like,0.0
+JK142_reg1_cell,Organoid,MES1_like,0.0
+JK142_reg1_cell,Organoid,MES2_like,0.0
+JK142_reg1_cell,Organoid,NPC1_like,0.0
+JK142_reg1_cell,Organoid,NPC2_like,0.0
+JK142_reg1_cell,Organoid,OPC_like,0.0
+JK142_reg1_cell,Primary Tissue,AC_like,0.0
+JK142_reg1_cell,Primary Tissue,MES1_like,0.0
+JK142_reg1_cell,Primary Tissue,MES2_like,0.0
+JK142_reg1_cell,Primary Tissue,NPC1_like,0.0
+JK142_reg1_cell,Primary Tissue,NPC2_like,0.0
+JK142_reg1_cell,Primary Tissue,OPC_like,0.0
+JK142_reg1_org,Organoid,MES2_like,63.68638239339752
+JK142_reg1_org,Organoid,MES1_like,23.658872077028885
+JK142_reg1_org,Organoid,AC_like,11.966987620357635
+JK142_reg1_org,Organoid,NPC2_like,0.6877579092159559
+JK142_reg1_org,Organoid,NPC1_like,0.0
+JK142_reg1_org,Organoid,OPC_like,0.0
+JK142_reg1_org,Primary Tissue,AC_like,0.0
+JK142_reg1_org,Primary Tissue,MES1_like,0.0
+JK142_reg1_org,Primary Tissue,MES2_like,0.0
+JK142_reg1_org,Primary Tissue,NPC1_like,0.0
+JK142_reg1_org,Primary Tissue,NPC2_like,0.0
+JK142_reg1_org,Primary Tissue,OPC_like,0.0
+JK142_reg1_tis,Organoid,AC_like,0.0
+JK142_reg1_tis,Organoid,MES1_like,0.0
+JK142_reg1_tis,Organoid,MES2_like,0.0
+JK142_reg1_tis,Organoid,NPC1_like,0.0
+JK142_reg1_tis,Organoid,NPC2_like,0.0
+JK142_reg1_tis,Organoid,OPC_like,0.0
+JK142_reg1_tis,Primary Tissue,AC_like,70.90119435396308
+JK142_reg1_tis,Primary Tissue,OPC_like,16.395222584147664
+JK142_reg1_tis,Primary Tissue,MES1_like,6.840390879478828
+JK142_reg1_tis,Primary Tissue,MES2_like,3.474484256243214
+JK142_reg1_tis,Primary Tissue,NPC1_like,2.3887079261672097
+JK142_reg1_tis,Primary Tissue,NPC2_like,0.0
+JK142_reg2_cell,Organoid,AC_like,0.0
+JK142_reg2_cell,Organoid,MES1_like,0.0
+JK142_reg2_cell,Organoid,MES2_like,0.0
+JK142_reg2_cell,Organoid,NPC1_like,0.0
+JK142_reg2_cell,Organoid,NPC2_like,0.0
+JK142_reg2_cell,Organoid,OPC_like,0.0
+JK142_reg2_cell,Primary Tissue,AC_like,0.0
+JK142_reg2_cell,Primary Tissue,MES1_like,0.0
+JK142_reg2_cell,Primary Tissue,MES2_like,0.0
+JK142_reg2_cell,Primary Tissue,NPC1_like,0.0
+JK142_reg2_cell,Primary Tissue,NPC2_like,0.0
+JK142_reg2_cell,Primary Tissue,OPC_like,0.0
+JK142_reg2_org,Organoid,AC_like,46.113306982872196
+JK142_reg2_org,Organoid,MES2_like,38.6034255599473
+JK142_reg2_org,Organoid,MES1_like,14.756258234519104
+JK142_reg2_org,Organoid,NPC2_like,0.3952569169960474
+JK142_reg2_org,Organoid,NPC1_like,0.13175230566534915
+JK142_reg2_org,Organoid,OPC_like,0.0
+JK142_reg2_org,Primary Tissue,AC_like,0.0
+JK142_reg2_org,Primary Tissue,MES1_like,0.0
+JK142_reg2_org,Primary Tissue,MES2_like,0.0
+JK142_reg2_org,Primary Tissue,NPC1_like,0.0
+JK142_reg2_org,Primary Tissue,NPC2_like,0.0
+JK142_reg2_org,Primary Tissue,OPC_like,0.0
+JK142_reg2_tis,Organoid,AC_like,0.0
+JK142_reg2_tis,Organoid,MES1_like,0.0
+JK142_reg2_tis,Organoid,MES2_like,0.0
+JK142_reg2_tis,Organoid,NPC1_like,0.0
+JK142_reg2_tis,Organoid,NPC2_like,0.0
+JK142_reg2_tis,Organoid,OPC_like,0.0
+JK142_reg2_tis,Primary Tissue,MES1_like,100.0
+JK142_reg2_tis,Primary Tissue,AC_like,0.0
+JK142_reg2_tis,Primary Tissue,MES2_like,0.0
+JK142_reg2_tis,Primary Tissue,NPC1_like,0.0
+JK142_reg2_tis,Primary Tissue,NPC2_like,0.0
+JK142_reg2_tis,Primary Tissue,OPC_like,0.0
+JK152_reg1_cell,Organoid,AC_like,0.0
+JK152_reg1_cell,Organoid,MES1_like,0.0
+JK152_reg1_cell,Organoid,MES2_like,0.0
+JK152_reg1_cell,Organoid,NPC1_like,0.0
+JK152_reg1_cell,Organoid,NPC2_like,0.0
+JK152_reg1_cell,Organoid,OPC_like,0.0
+JK152_reg1_cell,Primary Tissue,AC_like,0.0
+JK152_reg1_cell,Primary Tissue,MES1_like,0.0
+JK152_reg1_cell,Primary Tissue,MES2_like,0.0
+JK152_reg1_cell,Primary Tissue,NPC1_like,0.0
+JK152_reg1_cell,Primary Tissue,NPC2_like,0.0
+JK152_reg1_cell,Primary Tissue,OPC_like,0.0
+JK152_reg1_org,Organoid,MES1_like,45.422116527942926
+JK152_reg1_org,Organoid,MES2_like,28.45818470075307
+JK152_reg1_org,Organoid,AC_like,25.921521997621877
+JK152_reg1_org,Organoid,NPC1_like,0.15854141894569956
+JK152_reg1_org,Organoid,NPC2_like,0.03963535473642489
+JK152_reg1_org,Organoid,OPC_like,0.0
+JK152_reg1_org,Primary Tissue,AC_like,0.0
+JK152_reg1_org,Primary Tissue,MES1_like,0.0
+JK152_reg1_org,Primary Tissue,MES2_like,0.0
+JK152_reg1_org,Primary Tissue,NPC1_like,0.0
+JK152_reg1_org,Primary Tissue,NPC2_like,0.0
+JK152_reg1_org,Primary Tissue,OPC_like,0.0
+JK152_reg1_tis,Organoid,AC_like,0.0
+JK152_reg1_tis,Organoid,MES1_like,0.0
+JK152_reg1_tis,Organoid,MES2_like,0.0
+JK152_reg1_tis,Organoid,NPC1_like,0.0
+JK152_reg1_tis,Organoid,NPC2_like,0.0
+JK152_reg1_tis,Organoid,OPC_like,0.0
+JK152_reg1_tis,Primary Tissue,AC_like,67.53246753246754
+JK152_reg1_tis,Primary Tissue,MES1_like,31.44712430426716
+JK152_reg1_tis,Primary Tissue,MES2_like,0.5565862708719851
+JK152_reg1_tis,Primary Tissue,NPC1_like,0.27829313543599254
+JK152_reg1_tis,Primary Tissue,NPC2_like,0.0927643784786642
+JK152_reg1_tis,Primary Tissue,OPC_like,0.0927643784786642
+JK152_reg2_cell,Organoid,AC_like,0.0
+JK152_reg2_cell,Organoid,MES1_like,0.0
+JK152_reg2_cell,Organoid,MES2_like,0.0
+JK152_reg2_cell,Organoid,NPC1_like,0.0
+JK152_reg2_cell,Organoid,NPC2_like,0.0
+JK152_reg2_cell,Organoid,OPC_like,0.0
+JK152_reg2_cell,Primary Tissue,AC_like,0.0
+JK152_reg2_cell,Primary Tissue,MES1_like,0.0
+JK152_reg2_cell,Primary Tissue,MES2_like,0.0
+JK152_reg2_cell,Primary Tissue,NPC1_like,0.0
+JK152_reg2_cell,Primary Tissue,NPC2_like,0.0
+JK152_reg2_cell,Primary Tissue,OPC_like,0.0
+JK152_reg2_org,Organoid,MES1_like,46.39321074964639
+JK152_reg2_org,Organoid,AC_like,38.613861386138616
+JK152_reg2_org,Organoid,MES2_like,14.427157001414429
+JK152_reg2_org,Organoid,NPC2_like,0.3677510608203678
+JK152_reg2_org,Organoid,NPC1_like,0.19801980198019803
+JK152_reg2_org,Organoid,OPC_like,0.0
+JK152_reg2_org,Primary Tissue,AC_like,0.0
+JK152_reg2_org,Primary Tissue,MES1_like,0.0
+JK152_reg2_org,Primary Tissue,MES2_like,0.0
+JK152_reg2_org,Primary Tissue,NPC1_like,0.0
+JK152_reg2_org,Primary Tissue,NPC2_like,0.0
+JK152_reg2_org,Primary Tissue,OPC_like,0.0
+JK152_reg2_tis,Organoid,AC_like,0.0
+JK152_reg2_tis,Organoid,MES1_like,0.0
+JK152_reg2_tis,Organoid,MES2_like,0.0
+JK152_reg2_tis,Organoid,NPC1_like,0.0
+JK152_reg2_tis,Organoid,NPC2_like,0.0
+JK152_reg2_tis,Organoid,OPC_like,0.0
+JK152_reg2_tis,Primary Tissue,AC_like,52.73972602739726
+JK152_reg2_tis,Primary Tissue,MES1_like,44.031311154598825
+JK152_reg2_tis,Primary Tissue,MES2_like,3.0332681017612524
+JK152_reg2_tis,Primary Tissue,NPC1_like,0.19569471624266144
+JK152_reg2_tis,Primary Tissue,NPC2_like,0.0
+JK152_reg2_tis,Primary Tissue,OPC_like,0.0
+JK153_reg1_cell,Organoid,AC_like,0.0
+JK153_reg1_cell,Organoid,MES1_like,0.0
+JK153_reg1_cell,Organoid,MES2_like,0.0
+JK153_reg1_cell,Organoid,NPC1_like,0.0
+JK153_reg1_cell,Organoid,NPC2_like,0.0
+JK153_reg1_cell,Organoid,OPC_like,0.0
+JK153_reg1_cell,Primary Tissue,AC_like,0.0
+JK153_reg1_cell,Primary Tissue,MES1_like,0.0
+JK153_reg1_cell,Primary Tissue,MES2_like,0.0
+JK153_reg1_cell,Primary Tissue,NPC1_like,0.0
+JK153_reg1_cell,Primary Tissue,NPC2_like,0.0
+JK153_reg1_cell,Primary Tissue,OPC_like,0.0
+JK153_reg1_org,Organoid,MES1_like,55.52546045503792
+JK153_reg1_org,Organoid,AC_like,15.384615384615385
+JK153_reg1_org,Organoid,MES2_like,14.409534127843987
+JK153_reg1_org,Organoid,NPC2_like,12.513542795232935
+JK153_reg1_org,Organoid,NPC1_like,2.058504875406284
+JK153_reg1_org,Organoid,OPC_like,0.10834236186348861
+JK153_reg1_org,Primary Tissue,AC_like,0.0
+JK153_reg1_org,Primary Tissue,MES1_like,0.0
+JK153_reg1_org,Primary Tissue,MES2_like,0.0
+JK153_reg1_org,Primary Tissue,NPC1_like,0.0
+JK153_reg1_org,Primary Tissue,NPC2_like,0.0
+JK153_reg1_org,Primary Tissue,OPC_like,0.0
+JK153_reg1_tis,Organoid,AC_like,0.0
+JK153_reg1_tis,Organoid,MES1_like,0.0
+JK153_reg1_tis,Organoid,MES2_like,0.0
+JK153_reg1_tis,Organoid,NPC1_like,0.0
+JK153_reg1_tis,Organoid,NPC2_like,0.0
+JK153_reg1_tis,Organoid,OPC_like,0.0
+JK153_reg1_tis,Primary Tissue,AC_like,40.99429502852486
+JK153_reg1_tis,Primary Tissue,OPC_like,29.013854930725348
+JK153_reg1_tis,Primary Tissue,NPC1_like,24.69437652811736
+JK153_reg1_tis,Primary Tissue,NPC2_like,2.689486552567237
+JK153_reg1_tis,Primary Tissue,MES2_like,2.037489812550937
+JK153_reg1_tis,Primary Tissue,MES1_like,0.5704971475142625
+JK153_reg2_org,Organoid,MES1_like,44.71421345472939
+JK153_reg2_org,Organoid,AC_like,30.854830551340417
+JK153_reg2_org,Organoid,NPC2_like,18.563480020232674
+JK153_reg2_org,Organoid,NPC1_like,4.400606980273141
+JK153_reg2_org,Organoid,MES2_like,1.4162873039959536
+JK153_reg2_org,Organoid,OPC_like,0.05058168942842691
+JK153_reg2_org,Primary Tissue,AC_like,0.0
+JK153_reg2_org,Primary Tissue,MES1_like,0.0
+JK153_reg2_org,Primary Tissue,MES2_like,0.0
+JK153_reg2_org,Primary Tissue,NPC1_like,0.0
+JK153_reg2_org,Primary Tissue,NPC2_like,0.0
+JK153_reg2_org,Primary Tissue,OPC_like,0.0
+JK153_reg2_tis,Organoid,AC_like,0.0
+JK153_reg2_tis,Organoid,MES1_like,0.0
+JK153_reg2_tis,Organoid,MES2_like,0.0
+JK153_reg2_tis,Organoid,NPC1_like,0.0
+JK153_reg2_tis,Organoid,NPC2_like,0.0
+JK153_reg2_tis,Organoid,OPC_like,0.0
+JK153_reg2_tis,Primary Tissue,AC_like,57.23771580345286
+JK153_reg2_tis,Primary Tissue,NPC1_like,18.857901726427624
+JK153_reg2_tis,Primary Tissue,MES2_like,10.889774236387781
+JK153_reg2_tis,Primary Tissue,MES1_like,9.03054448871182
+JK153_reg2_tis,Primary Tissue,NPC2_like,3.5856573705179287
+JK153_reg2_tis,Primary Tissue,OPC_like,0.398406374501992
+JK156_reg1_org,Organoid,MES1_like,59.32061228769135
+JK156_reg1_org,Organoid,MES2_like,35.2904172782554
+JK156_reg1_org,Organoid,AC_like,4.57118892849654
+JK156_reg1_org,Organoid,NPC1_like,0.7129377227930384
+JK156_reg1_org,Organoid,NPC2_like,0.10484378276368211
+JK156_reg1_org,Organoid,OPC_like,0.0
+JK156_reg1_org,Primary Tissue,AC_like,0.0
+JK156_reg1_org,Primary Tissue,MES1_like,0.0
+JK156_reg1_org,Primary Tissue,MES2_like,0.0
+JK156_reg1_org,Primary Tissue,NPC1_like,0.0
+JK156_reg1_org,Primary Tissue,NPC2_like,0.0
+JK156_reg1_org,Primary Tissue,OPC_like,0.0
+JK156_reg1_tis,Organoid,AC_like,0.0
+JK156_reg1_tis,Organoid,MES1_like,0.0
+JK156_reg1_tis,Organoid,MES2_like,0.0
+JK156_reg1_tis,Organoid,NPC1_like,0.0
+JK156_reg1_tis,Organoid,NPC2_like,0.0
+JK156_reg1_tis,Organoid,OPC_like,0.0
+JK156_reg1_tis,Primary Tissue,MES1_like,62.31292517006802
+JK156_reg1_tis,Primary Tissue,AC_like,31.292517006802722
+JK156_reg1_tis,Primary Tissue,NPC1_like,3.537414965986395
+JK156_reg1_tis,Primary Tissue,MES2_like,2.4489795918367347
+JK156_reg1_tis,Primary Tissue,OPC_like,0.27210884353741494
+JK156_reg1_tis,Primary Tissue,NPC2_like,0.13605442176870747
+JK156_reg2_org,Organoid,MES1_like,75.40983606557377
+JK156_reg2_org,Organoid,MES2_like,18.741692512184315
+JK156_reg2_org,Organoid,AC_like,4.474966770048737
+JK156_reg2_org,Organoid,NPC1_like,1.1519716437749226
+JK156_reg2_org,Organoid,NPC2_like,0.2215330084182543
+JK156_reg2_org,Organoid,OPC_like,0.0
+JK156_reg2_org,Primary Tissue,AC_like,0.0
+JK156_reg2_org,Primary Tissue,MES1_like,0.0
+JK156_reg2_org,Primary Tissue,MES2_like,0.0
+JK156_reg2_org,Primary Tissue,NPC1_like,0.0
+JK156_reg2_org,Primary Tissue,NPC2_like,0.0
+JK156_reg2_org,Primary Tissue,OPC_like,0.0
+JK156_reg2_tis,Organoid,AC_like,0.0
+JK156_reg2_tis,Organoid,MES1_like,0.0
+JK156_reg2_tis,Organoid,MES2_like,0.0
+JK156_reg2_tis,Organoid,NPC1_like,0.0
+JK156_reg2_tis,Organoid,NPC2_like,0.0
+JK156_reg2_tis,Organoid,OPC_like,0.0
+JK156_reg2_tis,Primary Tissue,AC_like,69.73293768545994
+JK156_reg2_tis,Primary Tissue,MES1_like,24.629080118694365
+JK156_reg2_tis,Primary Tissue,MES2_like,4.451038575667656
+JK156_reg2_tis,Primary Tissue,NPC1_like,1.1869436201780417
+JK156_reg2_tis,Primary Tissue,NPC2_like,0.0
+JK156_reg2_tis,Primary Tissue,OPC_like,0.0
+JK163_reg1_cell,Organoid,AC_like,0.0
+JK163_reg1_cell,Organoid,MES1_like,0.0
+JK163_reg1_cell,Organoid,MES2_like,0.0
+JK163_reg1_cell,Organoid,NPC1_like,0.0
+JK163_reg1_cell,Organoid,NPC2_like,0.0
+JK163_reg1_cell,Organoid,OPC_like,0.0
+JK163_reg1_cell,Primary Tissue,AC_like,0.0
+JK163_reg1_cell,Primary Tissue,MES1_like,0.0
+JK163_reg1_cell,Primary Tissue,MES2_like,0.0
+JK163_reg1_cell,Primary Tissue,NPC1_like,0.0
+JK163_reg1_cell,Primary Tissue,NPC2_like,0.0
+JK163_reg1_cell,Primary Tissue,OPC_like,0.0
+JK163_reg1_org,Organoid,AC_like,49.48849104859335
+JK163_reg1_org,Organoid,MES1_like,34.52685421994885
+JK163_reg1_org,Organoid,MES2_like,13.171355498721226
+JK163_reg1_org,Organoid,NPC2_like,1.5345268542199488
+JK163_reg1_org,Organoid,NPC1_like,1.0230179028132993
+JK163_reg1_org,Organoid,OPC_like,0.2557544757033248
+JK163_reg1_org,Primary Tissue,AC_like,0.0
+JK163_reg1_org,Primary Tissue,MES1_like,0.0
+JK163_reg1_org,Primary Tissue,MES2_like,0.0
+JK163_reg1_org,Primary Tissue,NPC1_like,0.0
+JK163_reg1_org,Primary Tissue,NPC2_like,0.0
+JK163_reg1_org,Primary Tissue,OPC_like,0.0
+JK163_reg1_tis,Organoid,AC_like,0.0
+JK163_reg1_tis,Organoid,MES1_like,0.0
+JK163_reg1_tis,Organoid,MES2_like,0.0
+JK163_reg1_tis,Organoid,NPC1_like,0.0
+JK163_reg1_tis,Organoid,NPC2_like,0.0
+JK163_reg1_tis,Organoid,OPC_like,0.0
+JK163_reg1_tis,Primary Tissue,OPC_like,38.25338253382534
+JK163_reg1_tis,Primary Tissue,AC_like,24.846248462484624
+JK163_reg1_tis,Primary Tissue,NPC1_like,19.311193111931118
+JK163_reg1_tis,Primary Tissue,MES1_like,7.872078720787208
+JK163_reg1_tis,Primary Tissue,MES2_like,6.027060270602706
+JK163_reg1_tis,Primary Tissue,NPC2_like,3.6900369003690034
+JK163_reg2_cell,Organoid,AC_like,0.0
+JK163_reg2_cell,Organoid,MES1_like,0.0
+JK163_reg2_cell,Organoid,MES2_like,0.0
+JK163_reg2_cell,Organoid,NPC1_like,0.0
+JK163_reg2_cell,Organoid,NPC2_like,0.0
+JK163_reg2_cell,Organoid,OPC_like,0.0
+JK163_reg2_cell,Primary Tissue,AC_like,0.0
+JK163_reg2_cell,Primary Tissue,MES1_like,0.0
+JK163_reg2_cell,Primary Tissue,MES2_like,0.0
+JK163_reg2_cell,Primary Tissue,NPC1_like,0.0
+JK163_reg2_cell,Primary Tissue,NPC2_like,0.0
+JK163_reg2_cell,Primary Tissue,OPC_like,0.0
+JK163_reg2_org,Organoid,MES1_like,69.70954356846472
+JK163_reg2_org,Organoid,AC_like,19.70954356846473
+JK163_reg2_org,Organoid,MES2_like,9.336099585062241
+JK163_reg2_org,Organoid,NPC2_like,0.8298755186721992
+JK163_reg2_org,Organoid,NPC1_like,0.3112033195020747
+JK163_reg2_org,Organoid,OPC_like,0.1037344398340249
+JK163_reg2_org,Primary Tissue,AC_like,0.0
+JK163_reg2_org,Primary Tissue,MES1_like,0.0
+JK163_reg2_org,Primary Tissue,MES2_like,0.0
+JK163_reg2_org,Primary Tissue,NPC1_like,0.0
+JK163_reg2_org,Primary Tissue,NPC2_like,0.0
+JK163_reg2_org,Primary Tissue,OPC_like,0.0
+JK163_reg2_tis,Organoid,AC_like,0.0
+JK163_reg2_tis,Organoid,MES1_like,0.0
+JK163_reg2_tis,Organoid,MES2_like,0.0
+JK163_reg2_tis,Organoid,NPC1_like,0.0
+JK163_reg2_tis,Organoid,NPC2_like,0.0
+JK163_reg2_tis,Organoid,OPC_like,0.0
+JK163_reg2_tis,Primary Tissue,OPC_like,34.9911190053286
+JK163_reg2_tis,Primary Tissue,NPC1_like,26.287744227353464
+JK163_reg2_tis,Primary Tissue,NPC2_like,12.078152753108348
+JK163_reg2_tis,Primary Tissue,AC_like,11.900532859680284
+JK163_reg2_tis,Primary Tissue,MES2_like,9.591474245115453
+JK163_reg2_tis,Primary Tissue,MES1_like,5.150976909413854
+JK196_reg1_org,Organoid,MES2_like,59.247135842880525
+JK196_reg1_org,Organoid,MES1_like,31.98036006546645
+JK196_reg1_org,Organoid,AC_like,8.772504091653028
+JK196_reg1_org,Organoid,NPC1_like,0.0
+JK196_reg1_org,Organoid,NPC2_like,0.0
+JK196_reg1_org,Organoid,OPC_like,0.0
+JK196_reg1_org,Primary Tissue,AC_like,0.0
+JK196_reg1_org,Primary Tissue,MES1_like,0.0
+JK196_reg1_org,Primary Tissue,MES2_like,0.0
+JK196_reg1_org,Primary Tissue,NPC1_like,0.0
+JK196_reg1_org,Primary Tissue,NPC2_like,0.0
+JK196_reg1_org,Primary Tissue,OPC_like,0.0
+JK196_reg1_tis,Organoid,AC_like,0.0
+JK196_reg1_tis,Organoid,MES1_like,0.0
+JK196_reg1_tis,Organoid,MES2_like,0.0
+JK196_reg1_tis,Organoid,NPC1_like,0.0
+JK196_reg1_tis,Organoid,NPC2_like,0.0
+JK196_reg1_tis,Organoid,OPC_like,0.0
+JK196_reg1_tis,Primary Tissue,AC_like,71.51120751988431
+JK196_reg1_tis,Primary Tissue,MES2_like,12.65365148228489
+JK196_reg1_tis,Primary Tissue,MES1_like,11.930585683297181
+JK196_reg1_tis,Primary Tissue,NPC1_like,3.5430224150397684
+JK196_reg1_tis,Primary Tissue,NPC2_like,0.3615328994938539
+JK196_reg1_tis,Primary Tissue,OPC_like,0.0
+JK202_reg1_org,Organoid,MES1_like,97.73584905660377
+JK202_reg1_org,Organoid,AC_like,2.2641509433962264
+JK202_reg1_org,Organoid,MES2_like,0.0
+JK202_reg1_org,Organoid,NPC1_like,0.0
+JK202_reg1_org,Organoid,NPC2_like,0.0
+JK202_reg1_org,Organoid,OPC_like,0.0
+JK202_reg1_org,Primary Tissue,AC_like,0.0
+JK202_reg1_org,Primary Tissue,MES1_like,0.0
+JK202_reg1_org,Primary Tissue,MES2_like,0.0
+JK202_reg1_org,Primary Tissue,NPC1_like,0.0
+JK202_reg1_org,Primary Tissue,NPC2_like,0.0
+JK202_reg1_org,Primary Tissue,OPC_like,0.0
+JK202_reg1_tis,Organoid,AC_like,0.0
+JK202_reg1_tis,Organoid,MES1_like,0.0
+JK202_reg1_tis,Organoid,MES2_like,0.0
+JK202_reg1_tis,Organoid,NPC1_like,0.0
+JK202_reg1_tis,Organoid,NPC2_like,0.0
+JK202_reg1_tis,Organoid,OPC_like,0.0
+JK202_reg1_tis,Primary Tissue,AC_like,57.93581960104076
+JK202_reg1_tis,Primary Tissue,MES1_like,25.585429314830876
+JK202_reg1_tis,Primary Tissue,MES2_like,13.356461405030357
+JK202_reg1_tis,Primary Tissue,NPC1_like,2.9488291413703385
+JK202_reg1_tis,Primary Tissue,NPC2_like,0.08673026886383348
+JK202_reg1_tis,Primary Tissue,OPC_like,0.08673026886383348
+8036_2wk,Organoid,Malignant,99.95918367346938
+8036_2wk,Organoid,Immune,0.04081632653061225
+8036_2wk,Organoid,Endothelial,0.0
+8036_2wk,Organoid,Fibroblast,0.0
+8036_2wk,Organoid,Oligodendrocyte,0.0
+8036_2wk,Primary Tissue,Malignant,0.0
+8036_2wk,Primary Tissue,Endothelial,0.0
+8036_2wk,Primary Tissue,Fibroblast,0.0
+8036_2wk,Primary Tissue,Immune,0.0
+8036_2wk,Primary Tissue,Oligodendrocyte,0.0
+8036_8wk,Organoid,Malignant,99.95077528919516
+8036_8wk,Organoid,Immune,0.02461235540241201
+8036_8wk,Organoid,Oligodendrocyte,0.02461235540241201
+8036_8wk,Organoid,Endothelial,0.0
+8036_8wk,Organoid,Fibroblast,0.0
+8036_8wk,Primary Tissue,Malignant,0.0
+8036_8wk,Primary Tissue,Endothelial,0.0
+8036_8wk,Primary Tissue,Fibroblast,0.0
+8036_8wk,Primary Tissue,Immune,0.0
+8036_8wk,Primary Tissue,Oligodendrocyte,0.0
+8036_Tumor,Organoid,Malignant,0.0
+8036_Tumor,Organoid,Endothelial,0.0
+8036_Tumor,Organoid,Fibroblast,0.0
+8036_Tumor,Organoid,Immune,0.0
+8036_Tumor,Organoid,Oligodendrocyte,0.0
+8036_Tumor,Primary Tissue,Malignant,97.63418079096046
+8036_Tumor,Primary Tissue,Fibroblast,2.11864406779661
+8036_Tumor,Primary Tissue,Endothelial,0.14124293785310735
+8036_Tumor,Primary Tissue,Immune,0.1059322033898305
+8036_Tumor,Primary Tissue,Oligodendrocyte,0.0
+8165C_24wk,Organoid,Malignant,100.0
+8165C_24wk,Organoid,Endothelial,0.0
+8165C_24wk,Organoid,Fibroblast,0.0
+8165C_24wk,Organoid,Immune,0.0
+8165C_24wk,Organoid,Oligodendrocyte,0.0
+8165C_24wk,Primary Tissue,Malignant,0.0
+8165C_24wk,Primary Tissue,Endothelial,0.0
+8165C_24wk,Primary Tissue,Fibroblast,0.0
+8165C_24wk,Primary Tissue,Immune,0.0
+8165C_24wk,Primary Tissue,Oligodendrocyte,0.0
+8165C_2wk,Organoid,Malignant,99.78089395267308
+8165C_2wk,Organoid,Fibroblast,0.13146362839614373
+8165C_2wk,Organoid,Immune,0.0876424189307625
+8165C_2wk,Organoid,Endothelial,0.0
+8165C_2wk,Organoid,Oligodendrocyte,0.0
+8165C_2wk,Primary Tissue,Malignant,0.0
+8165C_2wk,Primary Tissue,Endothelial,0.0
+8165C_2wk,Primary Tissue,Fibroblast,0.0
+8165C_2wk,Primary Tissue,Immune,0.0
+8165C_2wk,Primary Tissue,Oligodendrocyte,0.0
+8165C_Tumor,Organoid,Malignant,0.0
+8165C_Tumor,Organoid,Endothelial,0.0
+8165C_Tumor,Organoid,Fibroblast,0.0
+8165C_Tumor,Organoid,Immune,0.0
+8165C_Tumor,Organoid,Oligodendrocyte,0.0
+8165C_Tumor,Primary Tissue,Malignant,98.10776138550352
+8165C_Tumor,Primary Tissue,Fibroblast,1.2187299550994226
+8165C_Tumor,Primary Tissue,Immune,0.4169339320076972
+8165C_Tumor,Primary Tissue,Endothelial,0.22450288646568314
+8165C_Tumor,Primary Tissue,Oligodendrocyte,0.032071840923669014
+8165PV_24wk,Organoid,Malignant,100.0
+8165PV_24wk,Organoid,Endothelial,0.0
+8165PV_24wk,Organoid,Fibroblast,0.0
+8165PV_24wk,Organoid,Immune,0.0
+8165PV_24wk,Organoid,Oligodendrocyte,0.0
+8165PV_24wk,Primary Tissue,Malignant,0.0
+8165PV_24wk,Primary Tissue,Endothelial,0.0
+8165PV_24wk,Primary Tissue,Fibroblast,0.0
+8165PV_24wk,Primary Tissue,Immune,0.0
+8165PV_24wk,Primary Tissue,Oligodendrocyte,0.0
+8165PV_2wk,Organoid,Malignant,99.73340442548654
+8165PV_2wk,Organoid,Fibroblast,0.15995734470807785
+8165PV_2wk,Organoid,Endothelial,0.053319114902692616
+8165PV_2wk,Organoid,Immune,0.053319114902692616
+8165PV_2wk,Organoid,Oligodendrocyte,0.0
+8165PV_2wk,Primary Tissue,Malignant,0.0
+8165PV_2wk,Primary Tissue,Endothelial,0.0
+8165PV_2wk,Primary Tissue,Fibroblast,0.0
+8165PV_2wk,Primary Tissue,Immune,0.0
+8165PV_2wk,Primary Tissue,Oligodendrocyte,0.0
+8165PV_Tumor,Organoid,Malignant,0.0
+8165PV_Tumor,Organoid,Endothelial,0.0
+8165PV_Tumor,Organoid,Fibroblast,0.0
+8165PV_Tumor,Organoid,Immune,0.0
+8165PV_Tumor,Organoid,Oligodendrocyte,0.0
+8165PV_Tumor,Primary Tissue,Malignant,98.9113530326594
+8165PV_Tumor,Primary Tissue,Fibroblast,0.6220839813374806
+8165PV_Tumor,Primary Tissue,Immune,0.3110419906687403
+8165PV_Tumor,Primary Tissue,Endothelial,0.11664074650077762
+8165PV_Tumor,Primary Tissue,Oligodendrocyte,0.038880248833592534
+8167_24wk,Organoid,Malignant,100.0
+8167_24wk,Organoid,Endothelial,0.0
+8167_24wk,Organoid,Fibroblast,0.0
+8167_24wk,Organoid,Immune,0.0
+8167_24wk,Organoid,Oligodendrocyte,0.0
+8167_24wk,Primary Tissue,Malignant,0.0
+8167_24wk,Primary Tissue,Endothelial,0.0
+8167_24wk,Primary Tissue,Fibroblast,0.0
+8167_24wk,Primary Tissue,Immune,0.0
+8167_24wk,Primary Tissue,Oligodendrocyte,0.0
+8167_2wk,Organoid,Malignant,99.5761127041516
+8167_2wk,Organoid,Oligodendrocyte,0.19324273781324022
+8167_2wk,Organoid,Fibroblast,0.13714000748036406
+8167_2wk,Organoid,Endothelial,0.09350455055479366
+8167_2wk,Organoid,Immune,0.0
+8167_2wk,Primary Tissue,Malignant,0.0
+8167_2wk,Primary Tissue,Endothelial,0.0
+8167_2wk,Primary Tissue,Fibroblast,0.0
+8167_2wk,Primary Tissue,Immune,0.0
+8167_2wk,Primary Tissue,Oligodendrocyte,0.0
+8167_Tumor,Organoid,Malignant,0.0
+8167_Tumor,Organoid,Endothelial,0.0
+8167_Tumor,Organoid,Fibroblast,0.0
+8167_Tumor,Organoid,Immune,0.0
+8167_Tumor,Organoid,Oligodendrocyte,0.0
+8167_Tumor,Primary Tissue,Malignant,97.95475415310126
+8167_Tumor,Primary Tissue,Fibroblast,1.8699390600217045
+8167_Tumor,Primary Tissue,Endothelial,0.14191501794807582
+8167_Tumor,Primary Tissue,Immune,0.025043826696719257
+8167_Tumor,Primary Tissue,Oligodendrocyte,0.008347942232239752
+8036_2wk,Organoid,NPC2_like,39.52633728052266
+8036_2wk,Organoid,NPC1_like,23.029808084932625
+8036_2wk,Organoid,AC_like,22.253981216823192
+8036_2wk,Organoid,OPC_like,10.820743160473663
+8036_2wk,Organoid,MES2_like,2.9808084932625563
+8036_2wk,Organoid,MES1_like,1.3883217639853003
+8036_2wk,Primary Tissue,AC_like,0.0
+8036_2wk,Primary Tissue,MES1_like,0.0
+8036_2wk,Primary Tissue,MES2_like,0.0
+8036_2wk,Primary Tissue,NPC1_like,0.0
+8036_2wk,Primary Tissue,NPC2_like,0.0
+8036_2wk,Primary Tissue,OPC_like,0.0
+8036_8wk,Organoid,AC_like,37.05983747845358
+8036_8wk,Organoid,NPC1_like,20.462940162521544
+8036_8wk,Organoid,NPC2_like,16.326028071903472
+8036_8wk,Organoid,OPC_like,13.420339817778872
+8036_8wk,Organoid,MES2_like,10.884018714602314
+8036_8wk,Organoid,MES1_like,1.8468357547402119
+8036_8wk,Primary Tissue,AC_like,0.0
+8036_8wk,Primary Tissue,MES1_like,0.0
+8036_8wk,Primary Tissue,MES2_like,0.0
+8036_8wk,Primary Tissue,NPC1_like,0.0
+8036_8wk,Primary Tissue,NPC2_like,0.0
+8036_8wk,Primary Tissue,OPC_like,0.0
+8036_Tumor,Organoid,AC_like,0.0
+8036_Tumor,Organoid,MES1_like,0.0
+8036_Tumor,Organoid,MES2_like,0.0
+8036_Tumor,Organoid,NPC1_like,0.0
+8036_Tumor,Organoid,NPC2_like,0.0
+8036_Tumor,Organoid,OPC_like,0.0
+8036_Tumor,Primary Tissue,NPC1_like,37.613019891500905
+8036_Tumor,Primary Tissue,NPC2_like,28.20976491862568
+8036_Tumor,Primary Tissue,OPC_like,18.48101265822785
+8036_Tumor,Primary Tissue,AC_like,10.560578661844485
+8036_Tumor,Primary Tissue,MES2_like,4.954792043399638
+8036_Tumor,Primary Tissue,MES1_like,0.18083182640144665
+8165C_24wk,Organoid,MES1_like,49.38933571641346
+8165C_24wk,Organoid,AC_like,28.030980041703902
+8165C_24wk,Organoid,MES2_like,14.268692284778076
+8165C_24wk,Organoid,NPC2_like,4.557640750670242
+8165C_24wk,Organoid,NPC1_like,3.5746201966041107
+8165C_24wk,Organoid,OPC_like,0.17873100983020554
+8165C_24wk,Primary Tissue,AC_like,0.0
+8165C_24wk,Primary Tissue,MES1_like,0.0
+8165C_24wk,Primary Tissue,MES2_like,0.0
+8165C_24wk,Primary Tissue,NPC1_like,0.0
+8165C_24wk,Primary Tissue,NPC2_like,0.0
+8165C_24wk,Primary Tissue,OPC_like,0.0
+8165C_2wk,Organoid,AC_like,49.846288976723756
+8165C_2wk,Organoid,MES1_like,28.151075977162932
+8165C_2wk,Organoid,MES2_like,15.502854633289415
+8165C_2wk,Organoid,NPC2_like,3.4694773825208607
+8165C_2wk,Organoid,NPC1_like,2.503293807641634
+8165C_2wk,Organoid,OPC_like,0.5270092226613966
+8165C_2wk,Primary Tissue,AC_like,0.0
+8165C_2wk,Primary Tissue,MES1_like,0.0
+8165C_2wk,Primary Tissue,MES2_like,0.0
+8165C_2wk,Primary Tissue,NPC1_like,0.0
+8165C_2wk,Primary Tissue,NPC2_like,0.0
+8165C_2wk,Primary Tissue,OPC_like,0.0
+8165C_Tumor,Organoid,AC_like,0.0
+8165C_Tumor,Organoid,MES1_like,0.0
+8165C_Tumor,Organoid,MES2_like,0.0
+8165C_Tumor,Organoid,NPC1_like,0.0
+8165C_Tumor,Organoid,NPC2_like,0.0
+8165C_Tumor,Organoid,OPC_like,0.0
+8165C_Tumor,Primary Tissue,MES1_like,44.42628309905198
+8165C_Tumor,Primary Tissue,AC_like,37.724746649231776
+8165C_Tumor,Primary Tissue,MES2_like,11.866623079437725
+8165C_Tumor,Primary Tissue,NPC2_like,3.170970905524681
+8165C_Tumor,Primary Tissue,NPC1_like,2.353710362863681
+8165C_Tumor,Primary Tissue,OPC_like,0.4576659038901602
+8165PV_24wk,Organoid,MES1_like,50.330033003300336
+8165PV_24wk,Organoid,AC_like,39.17491749174917
+8165PV_24wk,Organoid,MES2_like,9.966996699669966
+8165PV_24wk,Organoid,NPC1_like,0.264026402640264
+8165PV_24wk,Organoid,NPC2_like,0.23102310231023102
+8165PV_24wk,Organoid,OPC_like,0.033003300330033
+8165PV_24wk,Primary Tissue,AC_like,0.0
+8165PV_24wk,Primary Tissue,MES1_like,0.0
+8165PV_24wk,Primary Tissue,MES2_like,0.0
+8165PV_24wk,Primary Tissue,NPC1_like,0.0
+8165PV_24wk,Primary Tissue,NPC2_like,0.0
+8165PV_24wk,Primary Tissue,OPC_like,0.0
+8165PV_2wk,Organoid,MES1_like,58.72761293771719
+8165PV_2wk,Organoid,MES2_like,23.736968724939857
+8165PV_2wk,Organoid,AC_like,17.080994386527667
+8165PV_2wk,Organoid,NPC2_like,0.29403902699812884
+8165PV_2wk,Organoid,NPC1_like,0.13365410318096765
+8165PV_2wk,Organoid,OPC_like,0.02673082063619353
+8165PV_2wk,Primary Tissue,AC_like,0.0
+8165PV_2wk,Primary Tissue,MES1_like,0.0
+8165PV_2wk,Primary Tissue,MES2_like,0.0
+8165PV_2wk,Primary Tissue,NPC1_like,0.0
+8165PV_2wk,Primary Tissue,NPC2_like,0.0
+8165PV_2wk,Primary Tissue,OPC_like,0.0
+8165PV_Tumor,Organoid,AC_like,0.0
+8165PV_Tumor,Organoid,MES1_like,0.0
+8165PV_Tumor,Organoid,MES2_like,0.0
+8165PV_Tumor,Organoid,NPC1_like,0.0
+8165PV_Tumor,Organoid,NPC2_like,0.0
+8165PV_Tumor,Organoid,OPC_like,0.0
+8165PV_Tumor,Primary Tissue,AC_like,73.70283018867924
+8165PV_Tumor,Primary Tissue,MES1_like,16.391509433962266
+8165PV_Tumor,Primary Tissue,MES2_like,5.031446540880504
+8165PV_Tumor,Primary Tissue,NPC2_like,1.8867924528301887
+8165PV_Tumor,Primary Tissue,OPC_like,1.5723270440251573
+8165PV_Tumor,Primary Tissue,NPC1_like,1.4150943396226416
+8167_24wk,Organoid,AC_like,77.02175125488009
+8167_24wk,Organoid,NPC1_like,11.572783045175683
+8167_24wk,Organoid,MES2_like,7.194645844952594
+8167_24wk,Organoid,OPC_like,2.509760178471835
+8167_24wk,Organoid,NPC2_like,1.1991076408254322
+8167_24wk,Organoid,MES1_like,0.501952035694367
+8167_24wk,Primary Tissue,AC_like,0.0
+8167_24wk,Primary Tissue,MES1_like,0.0
+8167_24wk,Primary Tissue,MES2_like,0.0
+8167_24wk,Primary Tissue,NPC1_like,0.0
+8167_24wk,Primary Tissue,NPC2_like,0.0
+8167_24wk,Primary Tissue,OPC_like,0.0
+8167_2wk,Organoid,AC_like,82.30249154876674
+8167_2wk,Organoid,MES2_like,12.883435582822086
+8167_2wk,Organoid,NPC1_like,2.6793539501690247
+8167_2wk,Organoid,MES1_like,0.9014648804306999
+8167_2wk,Organoid,NPC2_like,0.7637410792537874
+8167_2wk,Organoid,OPC_like,0.46951295855765623
+8167_2wk,Primary Tissue,AC_like,0.0
+8167_2wk,Primary Tissue,MES1_like,0.0
+8167_2wk,Primary Tissue,MES2_like,0.0
+8167_2wk,Primary Tissue,NPC1_like,0.0
+8167_2wk,Primary Tissue,NPC2_like,0.0
+8167_2wk,Primary Tissue,OPC_like,0.0
+8167_Tumor,Organoid,AC_like,0.0
+8167_Tumor,Organoid,MES1_like,0.0
+8167_Tumor,Organoid,MES2_like,0.0
+8167_Tumor,Organoid,NPC1_like,0.0
+8167_Tumor,Organoid,NPC2_like,0.0
+8167_Tumor,Organoid,OPC_like,0.0
+8167_Tumor,Primary Tissue,AC_like,90.55735469575592
+8167_Tumor,Primary Tissue,NPC1_like,3.6730867564342935
+8167_Tumor,Primary Tissue,MES2_like,2.4117947843872507
+8167_Tumor,Primary Tissue,OPC_like,2.2328276802454408
+8167_Tumor,Primary Tissue,MES1_like,0.6391682290778933
+8167_Tumor,Primary Tissue,NPC2_like,0.48576785409919887

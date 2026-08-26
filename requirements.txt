@@ -1,0 +1,32 @@
+# Core single-cell / bioinformatics stack
+scanpy
+anndata
+infercnvpy
+liana
+cnmf
+harmonypy
+
+# Gene-ID conversion / enrichment
+gprofiler-official
+mygene
+
+# Statistics / survival / machine learning
+scipy
+scikit-learn
+lifelines
+
+# Data handling
+pandas
+numpy
+openpyxl            # required for reading/writing .xlsx (Table_S2)
+
+# Visualization
+matplotlib
+seaborn
+plotly
+matplotlib-venn
+kaleido             # optional: static image export for Plotly (Fig6H Sankey)
+
+# NOTE: This project was developed and run under specific package versions.
+# Run code/00_preprocessing/Package_Version_Check.py in your environment to
+# print the exact versions used, and pin them here before archiving if desired.
