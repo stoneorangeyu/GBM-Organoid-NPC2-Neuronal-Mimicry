@@ -1,0 +1,4 @@
+orig_call,malignant (CNV+),non-malignant (CNV-)
+malignant,709,62
+neuron,33,250
+neuron (neuron-only well),2,218

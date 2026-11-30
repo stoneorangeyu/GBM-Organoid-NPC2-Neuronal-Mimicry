@@ -1,0 +1,23 @@
+labels,analysis,median,n_up,n,p
+state_orig,NPC2 fraction PDE-Tissue,0.0014881778812638946,7,10,0.083984375
+state_orig,"rho(GEP6, NPC2 score) in Tissue",0.2790179875702059,9,10,0.009765625
+state_orig,"rho(GEP6, NPC2 score) in PDE",0.42122727609675986,10,10,0.001953125
+state_orig,donors where NPC2 has highest GEP6 (Tissue),,3,10,
+state_orig,donors where NPC2 has highest GEP6 (PDE),,4,10,
+state_orig,"rho(GEP9, NPC2 score) in Tissue",0.07952436367213607,6,10,0.375
+state_orig,"rho(GEP9, NPC2 score) in PDE",0.23849407125587457,10,10,0.001953125
+state_orig,donors where NPC2 has highest GEP9 (Tissue),,5,10,
+state_orig,donors where NPC2 has highest GEP9 (PDE),,7,10,
+state_orig,within-NPC2 GEP6 PDE-Tissue,0.011702588813128051,3,5,0.4375
+state_orig,within-NPC2 GEP9 PDE-Tissue,0.02313536878430192,5,5,0.0625
+state_noGEP69,NPC2 fraction PDE-Tissue,0.00132293901550047,6,10,0.275390625
+state_noGEP69,"rho(GEP6, NPC2 score) in Tissue",0.2867314756671454,9,10,0.005859375
+state_noGEP69,"rho(GEP6, NPC2 score) in PDE",0.42344344314456495,10,10,0.001953125
+state_noGEP69,donors where NPC2 has highest GEP6 (Tissue),,3,10,
+state_noGEP69,donors where NPC2 has highest GEP6 (PDE),,3,10,
+state_noGEP69,"rho(GEP9, NPC2 score) in Tissue",0.07404026174428761,6,10,0.431640625
+state_noGEP69,"rho(GEP9, NPC2 score) in PDE",0.22210025878129558,10,10,0.001953125
+state_noGEP69,donors where NPC2 has highest GEP9 (Tissue),,4,10,
+state_noGEP69,donors where NPC2 has highest GEP9 (PDE),,7,10,
+state_noGEP69,within-NPC2 GEP6 PDE-Tissue,0.011426268513426846,3,5,0.4375
+state_noGEP69,within-NPC2 GEP9 PDE-Tissue,0.02348584176326257,5,5,0.0625

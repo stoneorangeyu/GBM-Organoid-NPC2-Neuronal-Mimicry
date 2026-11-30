@@ -1,0 +1,7 @@
+state,n_genes,overlap_GEP6,overlap_GEP9,overlap_union,genes_removed
+MES1,50,0,0,0,
+MES2,50,0,0,0,
+AC,39,2,0,2,"FABP7, PMP2"
+OPC,50,3,0,3,"APOD, NKAIN4, PMP2"
+NPC1,50,2,0,2,"MAP2, SCG3"
+NPC2,50,2,2,4,"ATP1B1, CRABP1, GNG3, SNAP25"

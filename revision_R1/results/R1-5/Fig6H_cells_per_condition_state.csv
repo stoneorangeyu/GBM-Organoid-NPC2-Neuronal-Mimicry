@@ -1,0 +1,19 @@
+Group_Subtype,count
+Tumor Only | AC,187
+Tumor+CM | AC,118
+Tumor+Neuron | AC,78
+Tumor+CM | NPC1,49
+Tumor+Neuron | MES2,40
+Tumor Only | MES2,39
+Tumor Only | MES1,32
+Tumor Only | NPC1,31
+Tumor+Neuron | NPC2,28
+Tumor+Neuron | NPC1,26
+Tumor+Neuron | OPC,19
+Tumor+CM | MES1,16
+Tumor+CM | OPC,15
+Tumor Only | NPC2,15
+Tumor+CM | MES2,14
+Tumor+Neuron | MES1,12
+Tumor Only | OPC,12
+Tumor+CM | NPC2,11

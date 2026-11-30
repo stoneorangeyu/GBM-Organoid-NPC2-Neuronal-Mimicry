@@ -1,0 +1,9 @@
+GEP,transition,n_up,n
+1,Primary Tissue -> Derived Organoid,5,5
+1,Derived Organoid -> GS Line,0,5
+2,Primary Tissue -> Derived Organoid,0,5
+2,Derived Organoid -> GS Line,3,5
+6,Primary Tissue -> Derived Organoid,1,5
+6,Derived Organoid -> GS Line,3,5
+9,Primary Tissue -> Derived Organoid,3,5
+9,Derived Organoid -> GS Line,1,5

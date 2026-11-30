@@ -1,0 +1,17 @@
+Condition,replicate,MES1,MES2,AC,OPC,NPC1,NPC2,All
+Tumor Only,GBO-1,8,8,45,3,8,3,75
+Tumor Only,GBO-2,9,12,47,2,6,3,79
+Tumor Only,GBO-3,8,9,48,4,10,3,82
+Tumor Only,GBO-4,7,10,47,3,7,6,80
+Tumor Only,all replicates,32,39,187,12,31,15,316
+Tumor+CM,CondMedia-1,8,4,40,7,14,7,80
+Tumor+CM,CondMedia-2,8,6,35,1,21,3,74
+Tumor+CM,CondMedia-3,0,4,43,7,14,1,69
+Tumor+CM,all replicates,16,14,118,15,49,11,223
+Tumor+Neuron,CoCulture-1,2,6,18,2,5,2,35
+Tumor+Neuron,CoCulture-2,0,2,6,1,2,0,11
+Tumor+Neuron,CoCulture-3,1,9,18,4,6,5,43
+Tumor+Neuron,CoCulture-4,2,8,12,4,2,6,34
+Tumor+Neuron,CoCulture-5,2,12,13,1,7,5,40
+Tumor+Neuron,CoCulture-6,5,3,11,7,4,10,40
+Tumor+Neuron,all replicates,12,40,78,19,26,28,203
