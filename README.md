@@ -1,26 +1,36 @@
-# Transcriptomic Rewiring of Glioblastoma Organoids Reveals an NPC2-associated Neuronal Mimicry Program
+# Loss of the Native Microenvironment in Glioblastoma Organoids Is Associated with a Neuronal Program in the NPC2 State
 
 This repository contains the analysis and figure-generation code for the manuscript:
 
-> **Transcriptomic Rewiring of Glioblastoma Organoids Reveals an NPC2-associated Neuronal Mimicry Program**
+> **Loss of the Native Microenvironment in Glioblastoma Organoids Is Associated with a Neuronal Program in the NPC2 State**
+>
+> Lei Chen (revised manuscript, R1)
 
 The code reproduces every main and supplementary figure panel, from raw single-cell
 data preprocessing (malignant-cell purification, cNMF gene-expression-program discovery,
 cell–cell communication inference, and bulk deconvolution) through to the final
 publication figures.
 
+> **Revision (R1).** The code for the analyses added or changed during peer review is in
+> [`revision_R1/`](revision_R1/README.md). It re-tests all tissue–model comparisons with the
+> patient (or independent culture replicate) as the unit of analysis, confirms malignant identity
+> by copy-number inference, adds independent single-cell, spatial and bulk validation cohorts,
+> and regenerates the revised figure panels and Supplementary Tables S1–S3.
+> The scripts in `code/` below belong to the initial submission; their panel names follow the
+> original figure numbering. The original code is preserved as release `v1.0-submission`.
+
 ---
 
 ## Overview
 
-Using paired primary-tissue and patient-derived glioblastoma organoid (GBO) single-cell
-cohorts, together with co-culture models and bulk TCGA-GBM data, this study characterizes
-how the transcriptional ecosystem of glioblastoma is rewired *in vitro*. Consensus
-non-negative matrix factorization (cNMF) is used to define recurrent gene expression
-programs (GEPs); cell–cell communication (CCC) analysis maps the loss and rewiring of
-microenvironmental signaling; and a neuronal co-culture / spatial analysis links an
-NPC2-associated program to a neuronal-mimicry phenotype converging on NPC2-like malignant
-cells. Clinical relevance is evaluated by deconvolution and survival analysis in TCGA-GBM.
+Using paired primary-tissue and patient-derived glioblastoma organoid single-cell cohorts,
+together with published immune and neuronal co-culture datasets, spatial transcriptomics and
+bulk TCGA-GBM data, this study characterizes how isolation from the native microenvironment is
+associated with changes in malignant cell states. Consensus non-negative matrix factorization
+(cNMF) defines recurrent gene expression programs (GEPs); cell–cell communication analysis maps
+the loss of stromal paracrine signaling; and patient-level analyses show that a synaptic
+transmission program becomes coupled to the NPC2-like state in organoids, an association that is
+conserved in malignant cells of patient tumors. Survival analyses are exploratory.
 
 ---
 
@@ -41,7 +51,8 @@ cells. Clinical relevance is evaluated by deconvolution and survival analysis in
 │   ├── Figure5/                # GEP dynamics across models, time and space
 │   ├── Figure6/                # Co-culture (PBMC / neuron) validation & priming
 │   └── Figure7/                # TCGA-GBM translation: GEP scores & survival
-└── data/                       # Small processed tables consumed / produced by the scripts
+├── data/                       # Small processed tables consumed / produced by the scripts
+└── revision_R1/                # Revision (R1): new analyses, revised panels, Supplementary Tables (see its README)
 ```
 
 Each script is self-documented with a header describing the panel it produces. Scripts are
@@ -154,14 +165,15 @@ regenerate the table-based figure panels are provided under `data/`.
 | Neural co-culture (Tumor only / +Conditioned Medium / +Neuron) | Sun Y, Wang X, Zhang Z, *et al.* *Stem Cell Rep* 2025;20(7):102534. doi:10.1016/j.stemcr.2025.102534 | See source study |
 | Spatial transcriptomics — primary GBM section (Fig. 5E) | 10x Visium (see Methods) | See source study |
 | Clinical validation — bulk RNA-seq + survival | TCGA-GBM | Broad GDAC Firehose / NCI GDC |
+| Independent single-cell validation (revision) | Neftel C, *et al.* *Cell* 2019;178(4):835–849 | GEO **GSE131928** |
+| Matched tumor–organoid bulk RNA-seq (revision) | Jacob F, *et al.* *Cell* 2020 | GEO **GSE141945** |
+| Matched tumor–organoid bulk RNA-seq (revision) | — | GEO **GSE303683** |
+| Matched tissue–neurosphere bulk RNA-seq (revision) | Human Cancer Models Initiative (HCMI) | NCI GDC |
+| Spatial transcriptomics, all sections (revision) | GBM-space | https://www.gbmspace.org/ |
+| TCGA IDH1, G-CIMP and MGMT annotations (revision) | cBioPortal `gbm_tcga_pub2013` | https://www.cbioportal.org |
 
 Neftel meta-module gene sets used for malignant-subtype scoring are from Neftel *et al.*
 (*Cell* 2019) supplementary table (`mmc2.xlsx`).
-
-> **Note for the author:** GEO accessions GSE173278 and GSE141946 are inferred from the
-> file names used in the analysis code. Please confirm these and add the co-culture,
-> spatial, and TCGA accession identifiers to match the final journal Data Availability
-> statement before making the repository public.
 
 ---
 
@@ -211,10 +223,9 @@ and tables produced during preprocessing.
 
 If you use this code, please cite:
 
-> *Transcriptomic Rewiring of Glioblastoma Organoids Reveals an NPC2-associated Neuronal
-> Mimicry Program.* (Manuscript under review.)
+> Chen L. *Loss of the Native Microenvironment in Glioblastoma Organoids Is Associated with a Neuronal Program in the NPC2 State.* Discover Neuroscience (under review).
 
-*(Full author list, journal, year, DOI to be added upon publication.)*
+*(Journal, year and DOI will be added upon publication.)*
 
 ---
 

@@ -1,0 +1,18 @@
+# Revision R1 analyses (Python 3.10+)
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+lifelines
+anndata
+h5py
+scanpy
+infercnvpy
+openpyxl
+
+# Figures and supplementary-figure assembly
+matplotlib
+pymupdf
+pillow
+python-docx        # FINAL_01 reads the supplementary legends from the manuscript file (optional)
